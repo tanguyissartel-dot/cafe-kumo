@@ -1,0 +1,100 @@
+p{
+    color:red; 
+}
+
+nav li{
+    display:inline;
+    margin: 5rem;
+}
+
+header{
+    background-color: rgb(109, 56, 18);
+}
+
+img{
+    background-color: rgb(109, 56, 18);
+}
+
+header h1{
+    text-align: center;
+    color: rgb(143, 91, 42);
+}
+
+body{
+    background-color: rgb(241, 208, 135);
+}
+
+body h2{
+    text-align: center;
+    color: rgb(143, 91, 42);
+
+}
+
+.hero img{
+    display: block;
+    margin: auto;
+}
+
+.value {
+    line-height:1.6;
+    box-sizing:border-box;
+}
+
+.info {
+    line-height: 1.6;
+    box-sizing: border-box;
+
+}
+
+.value ul{
+    padding:0;
+}
+
+.info ul{
+    padding:0;
+}
+
+.drink-selection {
+    margin-top: 5rem;
+    margin-bottom: 5rem;
+    margin-left: 2rem;
+    background-color: gray;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    padding-left: 3rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+.drink-selection ul{
+    list-style: none;
+    line-height: 1.4;
+    padding: 0;
+}
+
+.drink-selection img{
+    margin-top: 2rem;
+}
+
+.navbar ul li {
+    display: inline;
+    justify-content: center;
+    
+}
+
+.navar ul li{
+    display: inline-block;
+    text-align: center;
+}
+
+.navbar a {
+    border:solid;
+    border-radius: 30px;
+    border-color: black;
+    background-color: rgb(151, 147, 134);
+    text-decoration: none;
+    color: white;
+    padding: 1rem;
+    
+}
